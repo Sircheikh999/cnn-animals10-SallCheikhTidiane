@@ -1,0 +1,38 @@
+{
+  "dataset": "Animals-10",
+  "kaggle_handle": "alessiocorrado99/animals10",
+  "dataset_download_path": "/kaggle/input/animals10",
+  "dataset_version": "non_exposée_par_KaggleHub",
+  "data_root": "/kaggle/input/animals10/raw-img",
+  "seed": 42,
+  "split_proportions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "num_classes": 10,
+  "class_to_idx": {
+    "cane": 0,
+    "cavallo": 1,
+    "elefante": 2,
+    "farfalla": 3,
+    "gallina": 4,
+    "gatto": 5,
+    "mucca": 6,
+    "pecora": 7,
+    "ragno": 8,
+    "scoiattolo": 9
+  },
+  "initial_images": 26179,
+  "retained_images": 26179,
+  "excluded_images": 0,
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs_max": 12,
+  "early_stopping_patience": 4,
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

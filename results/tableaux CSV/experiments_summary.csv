@@ -1,0 +1,5 @@
+family,optimizer,best_epoch,best_val_f1_macro,duration_seconds,duration_minutes,trainable_parameters,initial_lr,checkpoint,history_path
+CNN_zero,SGD,12,0.45667032916555633,2049.014277487,34.15023795811667,391466,0.01,/content/Animals10_Project/checkpoints/CNN_zero_SGD.pth,/content/Animals10_Project/results/CNN_zero_SGD_history.csv
+CNN_zero,Adam,11,0.5372071160364922,2003.8175427350006,33.396959045583344,391466,0.001,/content/Animals10_Project/checkpoints/CNN_zero_Adam.pth,/content/Animals10_Project/results/CNN_zero_Adam_history.csv
+ResNet18_transfer,SGD,8,0.9581028686774768,1927.2429121429996,32.12071520238332,5130,0.001,/content/Animals10_Project/checkpoints/ResNet18_transfer_SGD.pth,/content/Animals10_Project/results/ResNet18_transfer_SGD_history.csv
+ResNet18_transfer,Adam,11,0.9576488989695058,1866.7718610989996,31.112864351649993,5130,0.0003,/content/Animals10_Project/checkpoints/ResNet18_transfer_Adam.pth,/content/Animals10_Project/results/ResNet18_transfer_Adam_history.csv

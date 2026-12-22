@@ -1,0 +1,7 @@
+kagglehub
+scikit-learn
+pandas
+matplotlib
+seaborn
+pillow
+nbformat
